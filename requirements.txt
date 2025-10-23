@@ -1,0 +1,8 @@
+pandas
+duckdb
+faiss-cpu
+sentence-transformers
+openai
+streamlit
+numpy
+uuid
